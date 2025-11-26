@@ -1,0 +1,1 @@
+Draft a detailed article explaining zero-knowledge proofs in blockchain, including their impact on privacy, scalability, and smart contract verification. Target audience: intermediate web3 developers.

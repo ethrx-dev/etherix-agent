@@ -1,0 +1,1 @@
+Write a concise summary about the latest advances in Ethereum Layer 2 scaling solutions. List at least three current rollup projects and their differences.
